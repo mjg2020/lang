@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(git rm:*)",
+      "Bash(uv --help:*)",
+      "Bash(pip3 install:*)",
+      "Bash(uv init:*)",
+      "Bash(uv add:*)"
+    ]
+  }
+}
